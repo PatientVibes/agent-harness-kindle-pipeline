@@ -1,0 +1,117 @@
+{
+  "polanyi": {
+    "source": "<path-to-source>",
+    "title": "The Tacit Dimension",
+    "author": "Michael Polanyi",
+    "date": "1966",
+    "publisher": "Doubleday",
+    "accent": 2,
+    "tags": [
+      "tacit-knowledge",
+      "epistemology",
+      "knowing",
+      "models-vs-reality"
+    ],
+    "scanned": true,
+    "private": true
+  },
+  "suchman": {
+    "source": "<path-to-source>",
+    "title": "Plans and Situated Actions",
+    "author": "Lucy A. Suchman",
+    "date": "1987",
+    "publisher": "Cambridge University Press",
+    "accent": 1,
+    "tags": [
+      "situated-action",
+      "human-machine",
+      "plans",
+      "models-vs-reality"
+    ],
+    "scanned": false,
+    "private": true
+  },
+  "hochschild": {
+    "source": "<path-to-source>",
+    "title": "The Managed Heart",
+    "author": "Arlie Russell Hochschild",
+    "date": "1983",
+    "publisher": "University of California Press",
+    "accent": 5,
+    "tags": [
+      "emotional-labor",
+      "hidden-labor",
+      "managed-heart",
+      "models-vs-reality"
+    ],
+    "scanned": false,
+    "private": true
+  },
+  "bowker": {
+    "source": "<path-to-source>",
+    "title": "Sorting Things Out",
+    "author": "Geoffrey C. Bowker & Susan Leigh Star",
+    "date": "1999",
+    "publisher": "MIT Press",
+    "accent": 6,
+    "tags": [
+      "classification",
+      "infrastructure",
+      "hidden-complexity",
+      "models-vs-reality"
+    ],
+    "scanned": false,
+    "private": true
+  },
+  "perrow": {
+    "source": "<path-to-source>",
+    "title": "Normal Accidents",
+    "author": "Charles Perrow",
+    "date": "1984",
+    "publisher": "Basic Books",
+    "accent": 0,
+    "tags": [
+      "systems",
+      "complexity",
+      "coupling",
+      "accidents",
+      "models-vs-reality"
+    ],
+    "scanned": true,
+    "private": true
+  },
+  "scott": {
+    "source": "<path-to-source>",
+    "title": "Seeing Like a State",
+    "author": "James C. Scott",
+    "date": "1998",
+    "publisher": "Yale University Press",
+    "accent": 7,
+    "tags": [
+      "high-modernism",
+      "state-legibility",
+      "metis",
+      "models-vs-reality"
+    ],
+    "scanned": false,
+    "figure_appendix_pages": [
+      449,
+      450
+    ],
+    "private": true
+  },
+  "borges": {
+    "source": "",
+    "title": "On Exactitude in Science",
+    "author": "Jorge Luis Borges",
+    "date": "1946",
+    "accent": 7,
+    "tags": [
+      "maps",
+      "territory",
+      "models-vs-reality"
+    ],
+    "scanned": false,
+    "private": false
+  }
+}

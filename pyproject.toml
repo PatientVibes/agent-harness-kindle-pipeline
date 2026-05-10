@@ -1,0 +1,20 @@
+[project]
+name = "agent-harness-kindle-pipeline"
+version = "0.1.0"
+description = "Kindle Scribe pipeline orchestrator. Subprocess-calls the agent-tool-* CLIs in sequence per book."
+authors = [{ name = "Chris Moore", email = "chris.paul.moore@gmail.com" }]
+requires-python = ">=3.11"
+dependencies = [
+    "marker-pdf>=1,<2",
+    "surya-ocr>=0.4,<1",
+]
+
+[project.scripts]
+process-book = "kindle_pipeline_harness.process_book:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/kindle_pipeline_harness"]
